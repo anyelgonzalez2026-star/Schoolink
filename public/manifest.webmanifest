@@ -1,0 +1,18 @@
+{
+  "name": "Schoolink — School All in One Link",
+  "short_name": "Schoolink",
+  "description": "One connected education platform for classrooms, learning, families, and school operations. Made By Anyel Gonzalez.",
+  "start_url": "/dashboard",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f3f6fb",
+  "theme_color": "#0a1730",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

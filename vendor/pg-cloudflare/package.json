@@ -1,0 +1,19 @@
+{
+  "name": "pg-cloudflare",
+  "version": "1.4.1",
+  "description": "Vendored Cloudflare socket for pg on Workers",
+  "main": "index.js",
+  "exports": {
+    ".": {
+      "workerd": {
+        "import": "./index.js",
+        "require": "./index.js"
+      },
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js"
+  ],
+  "license": "MIT"
+}

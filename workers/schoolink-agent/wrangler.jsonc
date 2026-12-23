@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "schoolink-agent",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-11",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "ai": { "binding": "AI" },
+  "durable_objects": {
+    "bindings": [{ "name": "SchoolinkAgent", "class_name": "SchoolinkAgent" }]
+  },
+  "exports": {
+    "SchoolinkAgent": { "type": "durable-object", "storage": "sqlite" }
+  }
+}
